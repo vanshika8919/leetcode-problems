@@ -10,6 +10,7 @@ class Solution {
             if(seen.containsKey(diff)){
                 result[0]= seen.get(diff);
                 result[1]= i;
+                break;
             }
             seen.put(nums[i],i);
         }
